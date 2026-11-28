@@ -14,7 +14,7 @@ This consists of an 4-bit counter, and buttons increase and decrease the value s
 
 ## How to test
 
-Reset the game, then count down to 3 and press the button as fast as you can. You need to be 2 to play (or play with your imaginary friend).
+Reset the game, then count down from 3 (3, 2, 1, go !!!) and press the button as fast as you can. You need to be 2 to play (or play with your imaginary friend).
 
 ## External hardware
 
