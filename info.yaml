@@ -1,23 +1,23 @@
 # Tiny Tapeout project information (Wokwi project)
 project:
-  wokwi_id:     0       # Set this to the ID of your Wokwi project (the number from the project's URL)
-  title:        ""      # Project title
-  author:       ""      # Your name
-  discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  ""      # One line description of what your project does
-  language:     "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
-  clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
+  wokwi_id: "481929175813992449" # Set this to the ID of your Wokwi project (the number from the project's URL)
+  title: "Pushing_the_bomb_the_game" # Project title
+  author: "JRS" # Your name
+  discord: "" # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  description: "The goal is to push la bombe de l'autre côté pour qu'elle explose
+    en terrain adverse" # One line description of what your project does
+  language: "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
+  clock_hz: 200 # Clock frequency in Hz (or 0 if not applicable)
 
   # How many tiles your design occupies? A single tile is about 340x160 uM.
-  tiles: "1x1"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 3x4 or 4x4
-
+  tiles: "1x1" # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 3x4 or 4x4
 
 # The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-  ui[0]: ""
-  ui[1]: ""
+  ui[0]: "Button_0"
+  ui[1]: "Button_1"
   ui[2]: ""
   ui[3]: ""
   ui[4]: ""
@@ -26,23 +26,23 @@ pinout:
   ui[7]: ""
 
   # Outputs
-  uo[0]: ""
-  uo[1]: ""
-  uo[2]: ""
-  uo[3]: ""
-  uo[4]: ""
-  uo[5]: ""
-  uo[6]: ""
-  uo[7]: ""
+  uo[0]: "led_0"
+  uo[1]: "led_1"
+  uo[2]: "led_2"
+  uo[3]: "led_3"
+  uo[4]: "led_4"
+  uo[5]: "led_5"
+  uo[6]: "led_6"
+  uo[7]: "led_7"
 
   # Bidirectional pins
-  uio[0]: ""
-  uio[1]: ""
-  uio[2]: ""
-  uio[3]: ""
-  uio[4]: ""
-  uio[5]: ""
-  uio[6]: ""
+  uio[0]: "led_8"
+  uio[1]: "led_9"
+  uio[2]: "led_10"
+  uio[3]: "led_11"
+  uio[4]: "led_12"
+  uio[5]: "led_13"
+  uio[6]: "led-14"
   uio[7]: ""
 
 # Do not change!
