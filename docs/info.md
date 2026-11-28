@@ -9,12 +9,13 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Connect 3 buttons (one to reset, 1 to input 0 and 1 to input 1), and leds to all outputs and bidirectional outputs, except the last.
+This consists of an 4-bit counter, and buttons increase and decrease the value stored. It does not go below 0 and above 14. When soemeone reaches the end, the led blinks. This means that you lost (if it is on your side).
 
 ## How to test
 
-Explain how to use your project
+Reset the game, then count down to 3 and press the button as fast as you can. You need to be 2 to play (or play with your imaginary friend).
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+3 buttons, 15 leds.
